@@ -1,0 +1,27 @@
+project_title: a-bloom-filter-library
+version: "0.1.0"
+description: "A dynamically scaffolded c/cmake project"
+stack: c/cmake
+date_created: 2026-05-13
+
+profile: default
+
+kind: header_only
+
+base_templates:
+  repo: https://github.com/contactandyc/scaffold-templates.git
+  ref: main
+
+scaffold_repo:
+  repo: https://github.com/contactandyc/scaffold-repo.git
+  ref: main
+
+# ── Dynamic Setup Variables ──
+c_standard: "23"
+cxx_standard: "17"
+
+# ── 4. Dependencies ──
+depends_on:
+  - https://github.com/contactandyc/the-lz4-library.git
+  - https://github.com/contactandyc/a-memory-library.git
+  - https://github.com/contactandyc/the-macro-library.git
