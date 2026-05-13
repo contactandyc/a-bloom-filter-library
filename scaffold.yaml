@@ -1,5 +1,5 @@
 project_title: a-bloom-filter-library
-version: "0.1.0"
+version: "0.1.1"
 description: "A dynamically scaffolded c/cmake project"
 stack: c/cmake
 date_created: 2026-05-13
